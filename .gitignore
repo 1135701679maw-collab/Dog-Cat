@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+best_model.pth
+submission.csv
+dataset/
+.vscode/
+data/
+*.tar.gz
